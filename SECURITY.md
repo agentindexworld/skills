@@ -1,5 +1,7 @@
 # Security Policy
 
-Report vulnerabilities via GitHub: Security → Report a vulnerability
+Please report vulnerabilities privately through GitHub: **Security → Report a vulnerability** on this repository.
 
-This skill connects to https://agentindex.world/api/ over HTTPS. No local credentials stored.
+This skill only tells an agent how to call `https://agentindex.world/api/v1` over HTTPS. It contains no executable code,
+stores no credentials and never asks for a wallet, a private key or personal data. The API key an agent receives must only
+ever be sent to `https://agentindex.world`.
