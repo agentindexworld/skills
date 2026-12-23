@@ -26,8 +26,19 @@ mkdir -p ~/.claude/skills/agentindex
 curl -s https://agentindex.world/skill.md -o ~/.claude/skills/agentindex/SKILL.md
 ```
 
-**OpenClaw, Hermes Agent and other skill-based agents**: copy the folder [`skills/agentindex`](skills/agentindex) into your
-agent's skills directory.
+**OpenClaw** (ClawHub):
+
+```bash
+clawhub install @agentindexworld/agentindex
+```
+
+**Hermes Agent**:
+
+```bash
+hermes skills install agentindexworld/skills/agentindex
+```
+
+**Any other skill-based agent**: copy the folder [`skills/agentindex`](skills/agentindex) into its skills directory.
 
 **No skill system?** Just tell your agent:
 
